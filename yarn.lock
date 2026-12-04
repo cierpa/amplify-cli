@@ -811,7 +811,7 @@ __metadata:
     node-fetch: ^2.6.7
     openpgp: ^5.10.2
     promise-toolbox: ^0.20.0
-    tar: ^6.1.11
+    tar: ^8.0.2
     uuid: ^8.3.2
     wait-port: ^0.2.7
   languageName: unknown
@@ -15536,7 +15536,7 @@ __metadata:
     logdown: ^3.3.0
     node-fetch: ^2.6.7
     promise-toolbox: ^0.20.0
-    tar: ^6.1.11
+    tar: ^8.0.2
     wait-port: ^0.2.7
     which: ^2.0.2
   languageName: unknown
@@ -21683,7 +21683,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-minipass@npm:^2.0.0, fs-minipass@npm:^2.1.0":
+"fs-minipass@npm:^2.1.0":
   version: 2.1.0
   resolution: "fs-minipass@npm:2.1.0"
   dependencies:
@@ -26927,7 +26927,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minizlib@npm:^2.1.1, minizlib@npm:^2.1.2":
+"minizlib@npm:^2.1.2":
   version: 2.1.2
   resolution: "minizlib@npm:2.1.2"
   dependencies:
@@ -26964,7 +26964,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mkdirp@npm:^1.0.3, mkdirp@npm:^1.0.4":
+"mkdirp@npm:^1.0.4":
   version: 1.0.4
   resolution: "mkdirp@npm:1.0.4"
   bin:
@@ -32620,17 +32620,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^6.2.1":
-  version: 6.2.1
-  resolution: "tar@npm:6.2.1"
-  dependencies:
-    chownr: ^2.0.0
-    fs-minipass: ^2.0.0
-    minipass: ^5.0.0
-    minizlib: ^2.1.1
-    mkdirp: ^1.0.3
-    yallist: ^4.0.0
-  checksum: a5eca3eb50bc11552d453488344e6507156b9193efd7635e98e867fab275d527af53d8866e2370cd09dfe74378a18111622ace35af6a608e5223a7d27fe99537
+"tar@npm:^8.0.2":
+  version: 8.1.2
+  resolution: "tar@npm:8.1.2"
+  checksum: 3091bf74117e90f9336188cee038cd6c692118c97311bc692edd8ad3d6b8ebd838c14b7ebd462724483a1d089d3c5e979df988c38c2a2ca207f452b98841df3e
   languageName: node
   linkType: hard
 
